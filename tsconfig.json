@@ -1,16 +1,10 @@
 {
+  "extends": "./widget-src/tsconfig.json",
   "compilerOptions": {
-    "jsx": "react",
-    "jsxFactory": "figma.widget.h",
-    "jsxFragmentFactory": "figma.widget.Fragment",
-    "target": "es2016",
-    "lib": [
-      "es2016"
-    ],
-    "strict": true,
     "typeRoots": [
-      "../node_modules/@types",
-      "../node_modules/@figma"
+      "./node_modules/@types",
+      "./node_modules/@figma"
     ]
-  }
+  },
+  "include": ["widget-src/**/*.ts", "widget-src/**/*.tsx"]
 }

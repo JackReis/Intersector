@@ -4,13 +4,21 @@
     "jsxFactory": "figma.widget.h",
     "jsxFragmentFactory": "figma.widget.Fragment",
     "target": "es2016",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "lib": [
       "es2016"
     ],
     "strict": true,
+    "noEmit": true,
     "typeRoots": [
       "../node_modules/@types",
       "../node_modules/@figma"
+    ],
+    "types": [
+      "plugin-typings",
+      "widget-typings"
     ]
-  }
+  },
+  "include": ["./**/*.ts", "./**/*.tsx"]
 }
